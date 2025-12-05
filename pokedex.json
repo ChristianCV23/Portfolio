@@ -1,0 +1,97 @@
+[
+  {
+    "number": 1,
+    "name": "Bulbasaur",
+    "types": ["Planta", "Veneno"],
+    "abilities": ["Espesura"],
+    "stats": {
+      "HP": 45,
+      "Ataque": 49,
+      "Defensa": 49,
+      "Ataque Especial": 65,
+      "Defensa Especial": 65,
+      "Velocidad": 45
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+    "image_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1.png",
+    "hasMega": false,
+    "hasGmax": false,
+    "hasRegional": false
+  },
+  {
+    "number": 4,
+    "name": "Charmander",
+    "types": ["Fuego"],
+    "abilities": ["Mar Llamas"],
+    "stats": {
+      "HP": 39,
+      "Ataque": 52,
+      "Defensa": 43,
+      "Ataque Especial": 60,
+      "Defensa Especial": 50,
+      "Velocidad": 65
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+    "image_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/4.png",
+    "hasMega": false,
+    "hasGmax": true,
+    "hasRegional": false
+  },
+  {
+    "number": 7,
+    "name": "Squirtle",
+    "types": ["Agua"],
+    "abilities": ["Torrente"],
+    "stats": {
+      "HP": 44,
+      "Ataque": 48,
+      "Defensa": 65,
+      "Ataque Especial": 50,
+      "Defensa Especial": 64,
+      "Velocidad": 43
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+    "image_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/7.png",
+    "hasMega": true,
+    "hasGmax": false,
+    "hasRegional": true
+  },
+  {
+    "number": 25,
+    "name": "Pikachu",
+    "types": ["Eléctrico"],
+    "abilities": ["Electricidad Estática"],
+    "stats": {
+      "HP": 35,
+      "Ataque": 55,
+      "Defensa": 40,
+      "Ataque Especial": 50,
+      "Defensa Especial": 50,
+      "Velocidad": 90
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+    "image_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/25.png",
+    "hasMega": false,
+    "hasGmax": true,
+    "hasRegional": true
+  },
+  {
+    "number": 133,
+    "name": "Eevee",
+    "types": ["Normal"],
+    "abilities": ["Fuga", "Adaptable"],
+    "stats": {
+      "HP": 55,
+      "Ataque": 55,
+      "Defensa": 50,
+      "Ataque Especial": 45,
+      "Defensa Especial": 65,
+      "Velocidad": 55
+    },
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "image_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/133.png",
+    "hasMega": false,
+    "hasGmax": true,
+    "hasRegional": false
+  }
+]

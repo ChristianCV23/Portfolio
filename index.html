@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokédex Libro Digital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="pokedex-container" class="book">
+    <header>
+      <h1>Pokédex Interactiva</h1>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Buscar Pokémon..." />
+        <button id="searchBtn">
+          <img src="assets/icons/search.svg" alt="Buscar" />
+        </button>
+      </div>
+      <button id="darkModeBtn">Modo Oscuro</button>
+    </header>
+
+    <div id="book">
+      <div id="left-page" class="page"></div>
+      <div id="right-page" class="page"></div>
+    </div>
+
+    <footer>
+      <button id="prevBtn"><img src="assets/icons/left.svg" alt="Anterior" /></button>
+      <button id="nextBtn"><img src="assets/icons/right.svg" alt="Siguiente" /></button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

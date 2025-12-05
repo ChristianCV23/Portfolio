@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: "Lato", sans-serif;
+  background: linear-gradient(to right, #f0f0f0, #e0e0e0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.book {
+  width: 90%;
+  max-width: 900px;
+  background: #fff;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: background 0.5s;
+}
+
+header, footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #ffcb05;
+}
+
+h1 {
+  margin: 0;
+  color: #2a75bb;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px 0 0 5px;
+}
+
+.search-bar button {
+  background: #2a75bb;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+#book {
+  display: flex;
+  perspective: 1200px;
+  position: relative;
+  height: 500px;
+}
+
+.page {
+  flex: 1;
+  padding: 20px;
+  background: #fafafa;
+  transition: transform 0.8s;
+  overflow-y: auto;
+}
+
+.page img {
+  width: 200px;
+  display: block;
+  margin: 0 auto;
+}
+
+footer button {
+  background: #2a75bb;
+  border: none;
+  border-radius: 5px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.dark-mode {
+  background: #222;
+  color: #f0f0f0;
+}
+
+.dark-mode header {
+  background: #333;
+}
+
+.dark-mode footer {
+  background: #333;
+}
+.pokemon-img {
+  width: 250px;
+  transition: transform 0.5s;
+}
+
+.pokemon-img:hover {
+  transform: scale(1.1);
+}
+
+.extra-info {
+  margin-top: 10px;
+  font-size: 0.9em;
+  color: #555;
+}
+.fade-in {
+  animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
